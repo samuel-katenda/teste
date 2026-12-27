@@ -1,4 +1,4 @@
-
+while True:
 	try:
 		valor=int(input("Digite o primeiro valor:"))
 		valor1=int(input("Digite outro valor:"))
